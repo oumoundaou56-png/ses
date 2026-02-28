@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Cours de SES pour Anaëlle  — Cours Complet & Conforme au Programme Officiel</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#07080d;
+  --s1:#10121a;
+  --s2:#171922;
+  --s3:#1e2130;
+  --border:#252840;
+  --eco:#3ecf8e;
+  --soc:#f7786b;
+  --pol:#9d7dea;
+  --cross:#f0a500;
+  --text:#dde0f0;
+  --muted:#7a7d9a;
+  --white:#fff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:var(--bg);color:var(--text);line-height:1.72;overflow-x:hidden}
+
+/* ══════════ HERO ══════════ */
+.hero{
+min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+text-align:center;padding:4rem 2rem;position:relative;
+background:radial-gradient(ellipse 80% 50% at 20% 20%, rgba(62,207,142,.09) 0%, transparent 60%),
+radial-gradient(ellipse 70% 60% at 80% 80%, rgba(157,125,234,.09) 0%, transparent 60%),
+radial-gradient(ellipse 60% 40% at 50% 50%, rgba(247,120,107,.05) 0%, transparent 70%),
+var(–bg);
+}
+.hero::after{
+content:’’;position:absolute;inset:0;
+background:repeating-linear-gradient(90deg,rgba(255,255,255,.012) 0 1px,transparent 1px 64px),
+repeating-linear-gradient(0deg,rgba(255,255,255,.012) 0 1px,transparent 1px 64px);
+pointer-events:none;
+}
+.hero-badge{
+display:inline-flex;gap:.5rem;align-items:center;
+background:rgba(62,207,142,.08);border:1px solid rgba(62,207,142,.25);
+color:var(–eco);padding:.45rem 1.3rem;border-radius:50px;
+font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+margin-bottom:2rem;animation:up .6s ease both;
+}
+.hero h1{
+font-family:‘Syne’,serif;font-size:clamp(2.8rem,8vw,7rem);font-weight:800;
+line-height:1.04;margin-bottom:1.5rem;animation:up .7s ease .1s both;
+}
+.hero h1 em{font-style:normal}
+.e{color:var(–eco)}.s{color:var(–soc)}.p{color:var(–pol)}.c{color:var(–cross)}
+.hero-sub{
+max-width:640px;color:var(–muted);font-size:1.1rem;
+margin-bottom:3rem;animation:up .7s ease .2s both;
+}
+.hero-pills{
+display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;
+animation:up .7s ease .3s both;
+}
+.pill{
+padding:.6rem 1.6rem;border-radius:50px;font-weight:600;font-size:.9rem;
+border:2px solid;text-decoration:none;transition:all .2s;
+}
+.pill-e{border-color:var(–eco);color:var(–eco)}.pill-e:hover{background:var(–eco);color:#000}
+.pill-s{border-color:var(–soc);color:var(–soc)}.pill-s:hover{background:var(–soc);color:#000}
+.pill-p{border-color:var(–pol);color:var(–pol)}.pill-p:hover{background:var(–pol);color:#000}
+.pill-c{border-color:var(–cross);color:var(–cross)}.pill-c:hover{background:var(–cross);color:#000}
+.pill-intro{border-color:var(–muted);color:var(–muted)}.pill-intro:hover{background:var(–muted);color:#000}
+
+/* ══════════ STICKY NAV ══════════ */
+.snav{
+position:sticky;top:0;z-index:200;
+background:rgba(7,8,13,.94);backdrop-filter:blur(16px);
+border-bottom:1px solid var(–border);
+display:flex;overflow-x:auto;scrollbar-width:none;
+}
+.snav::-webkit-scrollbar{display:none}
+.snav a{
+padding:.9rem 1.3rem;white-space:nowrap;text-decoration:none;
+font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+color:var(–muted);border-bottom:3px solid transparent;transition:all .2s;
+}
+.snav a:hover,.snav a.active{color:var(–white);border-color:var(–eco)}
+.snav a.nav-e:hover{color:var(–eco);border-color:var(–eco)}
+.snav a.nav-s:hover{color:var(–soc);border-color:var(–soc)}
+.snav a.nav-p:hover{color:var(–pol);border-color:var(–pol)}
+.snav a.nav-c:hover{color:var(–cross);border-color:var(–cross)}
+
+/* ══════════ LAYOUT ══════════ */
+.page{max-width:920px;margin:0 auto;padding:4rem 1.5rem}
+
+/* ══════════ SECTION HEADER ══════════ */
+.sec-head{
+display:flex;align-items:flex-start;gap:1.5rem;
+padding:3rem 0 2.5rem;border-top:1px solid var(–border);
+}
+.sec-head:first-child{border-top:none;padding-top:1rem}
+.sec-icon{
+width:60px;height:60px;border-radius:18px;flex-shrink:0;
+display:flex;align-items:center;justify-content:center;font-size:1.7rem;
+}
+.ico-e{background:rgba(62,207,142,.12);border:1px solid rgba(62,207,142,.2)}
+.ico-s{background:rgba(247,120,107,.12);border:1px solid rgba(247,120,107,.2)}
+.ico-p{background:rgba(157,125,234,.12);border:1px solid rgba(157,125,234,.2)}
+.ico-c{background:rgba(240,165,0,.12);border:1px solid rgba(240,165,0,.2)}
+.ico-i{background:rgba(122,125,154,.12);border:1px solid rgba(122,125,154,.2)}
+.sec-meta .label{
+font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.3rem;
+}
+.label-e{color:var(–eco)}.label-s{color:var(–soc)}.label-p{color:var(–pol)}.label-c{color:var(–cross)}.label-i{color:var(–muted)}
+.sec-meta h2{font-family:‘Syne’,serif;font-size:clamp(1.6rem,3.5vw,2.5rem);font-weight:700;line-height:1.15}
+.sec-meta p{color:var(–muted);font-size:.95rem;margin-top:.5rem}
+
+/* ══════════ CARDS ══════════ */
+.card{
+background:var(–s2);border:1px solid var(–border);
+border-radius:18px;padding:2rem 2.2rem;margin-bottom:1.8rem;
+position:relative;overflow:hidden;transition:transform .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-2px)}
+.card.ce{border-left:4px solid var(–eco)}
+.card.cs{border-left:4px solid var(–soc)}
+.card.cp{border-left:4px solid var(–pol)}
+.card.cc{border-left:4px solid var(–cross)}
+.card.ci{border-left:4px solid var(–muted)}
+.card h3{
+font-family:‘Syne’,serif;font-size:1.25rem;font-weight:700;
+display:flex;align-items:center;gap:.7rem;margin-bottom:1.2rem;
+}
+.card p,.card li{color:#c5c8df;font-size:.97rem}
+.card ul,.card ol{padding-left:1.4rem;margin:.6rem 0}
+.card li{margin:.35rem 0}
+
+/* ══════════ BOXES ══════════ */
+.def,.ex,.imp,.rem,.schema,.calcbox{
+border-radius:12px;padding:1.2rem 1.6rem;margin:1.2rem 0;
+}
+.def{background:rgba(0,0,0,.4);border:1px solid var(–border)}
+.def::before{content:‘📖 DÉFINITION’;display:block;font-size:.68rem;font-weight:800;letter-spacing:.12em;color:#f5c518;margin-bottom:.5rem}
+.ex{background:rgba(245,197,24,.05);border:1px dashed rgba(245,197,24,.3)}
+.ex::before{content:‘💡 EXEMPLE’;display:block;font-size:.68rem;font-weight:800;letter-spacing:.12em;color:#f5c518;margin-bottom:.5rem}
+.imp{background:rgba(247,120,107,.07);border:1px solid rgba(247,120,107,.2)}
+.imp::before{content:‘⚠️ POINT CLÉ’;display:block;font-size:.68rem;font-weight:800;letter-spacing:.12em;color:var(–soc);margin-bottom:.5rem}
+.rem{background:rgba(157,125,234,.07);border:1px solid rgba(157,125,234,.2)}
+.rem::before{content:‘💜 À MÉMORISER’;display:block;font-size:.68rem;font-weight:800;letter-spacing:.12em;color:var(–pol);margin-bottom:.5rem}
+.calcbox{background:rgba(62,207,142,.06);border:1px solid rgba(62,207,142,.25)}
+.calcbox::before{content:‘🧮 FORMULE’;display:block;font-size:.68rem;font-weight:800;letter-spacing:.12em;color:var(–eco);margin-bottom:.5rem}
+.def p,.ex p,.imp p,.rem p,.calcbox p{margin:0;color:var(–text)}
+
+/* ══════════ SCHEMA / FLOW ══════════ */
+.schema{background:var(–s1);border:1px solid var(–border);text-align:center}
+.schema-title{font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(–muted);margin-bottom:1.2rem}
+.flow{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.6rem}
+.fbox{background:var(–s3);border:1px solid var(–border);padding:.5rem 1rem;border-radius:8px;font-size:.84rem;font-weight:600}
+.fbox.fe{border-color:rgba(62,207,142,.35);color:var(–eco)}
+.fbox.fs{border-color:rgba(247,120,107,.35);color:var(–soc)}
+.fbox.fp{border-color:rgba(157,125,234,.35);color:var(–pol)}
+.fbox.fc{border-color:rgba(240,165,0,.35);color:var(–cross)}
+.farrow{color:var(–muted);font-size:1.1rem}
+
+/* ══════════ TABLE ══════════ */
+.tw{overflow-x:auto;margin:1.2rem 0}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th{background:rgba(255,255,255,.04);padding:.75rem 1rem;text-align:left;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(–muted);border-bottom:2px solid var(–border)}
+td{padding:.75rem 1rem;border-bottom:1px solid var(–border);color:#c5c8df;vertical-align:top}
+tr:hover td{background:rgba(255,255,255,.02)}
+
+/* ══════════ CHIPS ══════════ */
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}
+.chip{padding:.3rem .9rem;border-radius:50px;font-size:.78rem;font-weight:600;border:1px solid}
+.chip-e{border-color:rgba(62,207,142,.3);color:var(–eco);background:rgba(62,207,142,.07)}
+.chip-s{border-color:rgba(247,120,107,.3);color:var(–soc);background:rgba(247,120,107,.07)}
+.chip-p{border-color:rgba(157,125,234,.3);color:var(–pol);background:rgba(157,125,234,.07)}
+.chip-c{border-color:rgba(240,165,0,.3);color:var(–cross);background:rgba(240,165,0,.07)}
+.chip-g{border-color:var(–border);color:var(–muted);background:rgba(255,255,255,.03)}
+
+/* ══════════ ACCORDION ══════════ */
+details{background:var(–s3);border:1px solid var(–border);border-radius:12px;margin:.6rem 0;overflow:hidden}
+summary{padding:.9rem 1.4rem;cursor:pointer;font-weight:600;font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::after{content:’+’;font-size:1.2rem;color:var(–muted);flex-shrink:0}
+details[open] summary::after{content:‘−’}
+details>div{padding:0 1.4rem 1.4rem;color:#c5c8df;line-height:1.7}
+details>div p{margin-bottom:.5rem}
+details>div ul{padding-left:1.3rem}
+details>div li{margin:.3rem 0}
+
+/* ══════════ EXERCICES ══════════ */
+.exo{
+background:linear-gradient(135deg,rgba(157,125,234,.07),rgba(62,207,142,.04));
+border:1px solid rgba(157,125,234,.2);border-radius:18px;
+padding:2rem 2.2rem;margin:2rem 0;
+}
+.exo h4{font-family:‘Syne’,serif;font-size:1.2rem;font-weight:700;margin-bottom:1.4rem;display:flex;align-items:center;gap:.6rem}
+.q-block{margin-bottom:2rem}
+.q-block>p{font-weight:600;margin-bottom:.8rem;color:var(–white)}
+.opts{display:grid;gap:.45rem}
+.opt{
+display:flex;align-items:flex-start;gap:.8rem;padding:.75rem 1rem;
+border:1px solid var(–border);border-radius:8px;cursor:pointer;
+transition:all .2s;background:var(–s2);user-select:none;
+}
+.opt:hover{border-color:rgba(157,125,234,.4);background:rgba(157,125,234,.05)}
+.opt.ok{border-color:var(–eco);background:rgba(62,207,142,.1)}
+.opt.ko{border-color:var(–soc);background:rgba(247,120,107,.1)}
+.opt-l{
+width:26px;height:26px;border-radius:50%;background:var(–border);
+display:flex;align-items:center;justify-content:center;
+font-size:.75rem;font-weight:700;flex-shrink:0;margin-top:.05rem;
+}
+.opt span{font-size:.93rem;color:#c5c8df}
+.fb{display:none;margin-top:.8rem;padding:1rem 1.3rem;border-radius:9px;font-size:.9rem;font-weight:500}
+.fb.show{display:block}
+.fb.ok{background:rgba(62,207,142,.1);border:1px solid rgba(62,207,142,.3);color:var(–eco)}
+.fb.ko{background:rgba(247,120,107,.1);border:1px solid rgba(247,120,107,.3);color:var(–soc)}
+
+/* VF */
+.vf-item{display:flex;align-items:flex-start;gap:.8rem;padding:.85rem 1rem;background:var(–s2);border:1px solid var(–border);border-radius:9px;margin:.5rem 0}
+.vf-text{flex:1;font-size:.93rem;color:#c5c8df}
+.vf-btns{display:flex;gap:.4rem;flex-shrink:0}
+.vf-btn{
+padding:.3rem .85rem;border-radius:6px;border:1px solid var(–border);
+background:none;color:var(–muted);cursor:pointer;font-family:‘Outfit’,sans-serif;
+font-weight:600;font-size:.83rem;transition:all .2s;
+}
+.vf-btn:hover{border-color:var(–eco);color:var(–eco)}
+.vf-ok{background:rgba(62,207,142,.15);border-color:var(–eco);color:var(–eco)}
+.vf-ko{background:rgba(247,120,107,.15);border-color:var(–soc);color:var(–soc)}
+.vf-res{font-size:1.1rem;margin-top:.1rem}
+
+/* CALCUL INTERACTIF */
+.calc-inter{background:var(–s3);border:1px solid var(–border);border-radius:12px;padding:1.4rem;margin:1rem 0}
+.calc-inter label{display:block;font-size:.82rem;font-weight:600;color:var(–muted);margin-bottom:.3rem}
+.calc-inter input{
+width:100%;background:var(–s1);border:1px solid var(–border);color:var(–text);
+padding:.6rem 1rem;border-radius:7px;font-family:‘JetBrains Mono’,monospace;font-size:.95rem;
+outline:none;transition:border-color .2s;
+}
+.calc-inter input:focus{border-color:var(–eco)}
+.calc-inter .calc-row{display:flex;gap:.8rem;margin-bottom:.8rem;flex-wrap:wrap}
+.calc-inter .calc-field{flex:1;min-width:120px}
+.btn-calc{
+padding:.6rem 1.6rem;background:var(–eco);color:#000;border:none;
+border-radius:8px;font-family:‘Outfit’,sans-serif;font-weight:700;cursor:pointer;
+transition:all .2s;font-size:.9rem;
+}
+.btn-calc:hover{opacity:.85}
+.calc-result{margin-top:.8rem;padding:.8rem 1.2rem;background:rgba(62,207,142,.08);border:1px solid rgba(62,207,142,.25);border-radius:8px;font-family:‘JetBrains Mono’,monospace;font-size:.95rem;color:var(–eco);display:none}
+.calc-result.show{display:block}
+
+/* ══════════ DIVIDER & FOOTER ══════════ */
+.div{height:1px;background:var(–border);margin:0}
+footer{text-align:center;padding:5rem 2rem;color:var(–muted)}
+footer .big{font-family:‘Syne’,serif;font-size:2rem;color:var(–text);margin-bottom:.5rem}
+.back{
+position:fixed;bottom:1.8rem;right:1.8rem;
+width:44px;height:44px;border-radius:50%;
+background:var(–pol);color:#fff;
+display:flex;align-items:center;justify-content:center;
+font-size:1.1rem;text-decoration:none;
+box-shadow:0 4px 20px rgba(157,125,234,.4);
+transition:all .2s;
+}
+.back:hover{transform:translateY(-3px)}
+
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){.page{padding:2.5rem 1rem}.card{padding:1.4rem}.exo{padding:1.4rem}}
+</style>
+
+</head>
+<body>
+
+<!-- ══════════════════ HERO ══════════════════ -->
+
+<section class="hero" id="top">
+  <div class="hero-badge">📚 Programme officiel · Seconde · 2024–2025</div>
+  <h1>
+    <em class="e">Sciences</em><br>
+    <em class="s">Économiques</em><br>
+    <em class="p">& Sociales</em>
+  </h1>
+  <p class="hero-sub">Tout le programme officiel de SES en Seconde — 6 chapitres, cours complets, schémas, exemples concrets, exercices interactifs. Conforme au Bulletin Officiel.</p>
+  <div class="hero-pills">
+    <a href="#intro" class="pill pill-intro">⚗️ Intro aux SES</a>
+    <a href="#ch1" class="pill pill-e">📈 Ch1 – Richesses</a>
+    <a href="#ch2" class="pill pill-e">🛒 Ch2 – Marchés</a>
+    <a href="#ch3" class="pill pill-s">🌱 Ch3 – Socialisation</a>
+    <a href="#ch4" class="pill pill-p">🏛️ Ch4 – Vie politique</a>
+    <a href="#ch5" class="pill pill-c">🎓 Ch5 – Diplôme & Emploi</a>
+  </div>
+</section>
+
+<!-- ══════════════════ STICKY NAV ══════════════════ -->
+
+<nav class="snav">
+  <a href="#intro" class="nav-i">⚗️ Intro</a>
+  <a href="#ch1" class="nav-e">📈 Richesses</a>
+  <a href="#ch2" class="nav-e">🛒 Marché</a>
+  <a href="#ch3" class="nav-s">🌱 Socialisation</a>
+  <a href="#ch4" class="nav-p">🏛️ Politique</a>
+  <a href="#ch5" class="nav-c">🎓 Diplôme</a>
+</nav>
+
+<div class="page">
+
+<!-- ══════════════════════════════════════════════
+     CHAPITRE INTRO : LES 3 SCIENCES SOCIALES
+══════════════════════════════════════════════ -->
+
+<div id="intro">
+<div class="sec-head">
+  <div class="sec-icon ico-i">⚗️</div>
+  <div class="sec-meta">
+    <div class="label label-i">Chapitre Introductif</div>
+    <h2>Comment raisonnent les économistes, les sociologues et les politistes ?</h2>
+    <p>Les sciences sociales, la démarche scientifique, causalité et corrélation</p>
+  </div>
+</div>
+
+<div class="card ci">
+  <h3>🔬 A. Qu'est-ce que les sciences sociales ?</h3>
+  <div class="def"><p>Les <strong>sciences sociales</strong> sont des disciplines qui étudient les comportements humains et l'organisation des sociétés de manière scientifique, en formulant des hypothèses, en collectant des données et en les confrontant à la réalité.</p></div>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Discipline</th><th>Question centrale</th><th>Objet d'étude</th><th>Méthodes clés</th></tr></thead>
+      <tbody>
+        <tr><td><strong>🔵 Économie</strong></td><td>Comment allouer efficacement des ressources rares ?</td><td>Production, échange, consommation, prix</td><td>Modèles, statistiques, expériences naturelles</td></tr>
+        <tr><td><strong>🔴 Sociologie</strong></td><td>Comment fait-on société ? Comment expliquer les comportements sociaux ?</td><td>Groupes, socialisation, inégalités, normes</td><td>Enquêtes, questionnaires, entretiens, observation</td></tr>
+        <tr><td><strong>🟣 Science politique</strong></td><td>Comment se conquiert et s'exerce le pouvoir politique ?</td><td>État, démocratie, vote, partis, opinion</td><td>Analyse institutionnelle, sondages, statistiques électorales</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card ci">
+  <h3>📐 B. La démarche scientifique en sciences sociales</h3>
+  <div class="schema">
+    <div class="schema-title">Les étapes de la démarche scientifique</div>
+    <div class="flow">
+      <div class="fbox fp">1. Observation d'un fait</div><div class="farrow">→</div>
+      <div class="fbox fe">2. Formulation d'hypothèses</div><div class="farrow">→</div>
+      <div class="fbox fs">3. Enquête / modèle / données</div><div class="farrow">→</div>
+      <div class="fbox fc">4. Confrontation au réel</div><div class="farrow">→</div>
+      <div class="fbox fp">5. Conclusion (provisoire)</div>
+    </div>
+  </div>
+  <div class="def"><p>Un <strong>modèle</strong> est une représentation simplifiée de la réalité. Il ne prétend pas être réaliste dans tous ses détails, mais permet de comprendre des phénomènes complexes. Ex : la courbe offre/demande.</p></div>
+  <div class="imp"><p>Les modèles sont des outils de compréhension, pas des vérités absolues. Les scientifiques exposent leurs résultats à la critique d'autres chercheurs pour améliorer leurs théories.</p></div>
+</div>
+
+<div class="card ci">
+  <h3>🔗 C. Causalité vs Corrélation — La distinction FONDAMENTALE</h3>
+  <div class="def"><p>La <strong>corrélation</strong> est une relation statistique entre deux variables qui varient ensemble (l'une augmente quand l'autre augmente, ou diminue). Elle ne signifie PAS que l'une cause l'autre.</p></div>
+  <div class="def"><p>La <strong>causalité</strong> signifie que A provoque B : A est la cause, B est la conséquence. Pour affirmer une causalité, il faut pouvoir éliminer les causes alternatives.</p></div>
+  <div class="ex"><p><strong>Exemple classique :</strong> On observe que les pays où l'on consomme plus de chocolat ont plus de prix Nobel. C'est une <strong>corrélation</strong>, pas une causalité ! Les deux phénomènes s'expliquent par un troisième facteur : la richesse du pays (qui permet plus d'études et plus de chocolat).<br><br>
+  <strong>Exemple de causalité :</strong> Fumer augmente le risque de cancer du poumon. Des milliers d'études ont montré un lien causal en éliminant les autres explications.</p></div>
+  <div class="imp"><p><strong>La corrélation n'implique pas la causalité !</strong> C'est l'un des pièges les plus fréquents du raisonnement en SES. Toujours chercher si une 3e variable (variable cachée) n'explique pas la corrélation observée.</p></div>
+</div>
+
+<!-- EXOS INTRO -->
+
+<div class="exo">
+  <h4>✏️ Exercices — Introduction aux SES</h4>
+  <div class="q-block">
+    <p>1. Quelle est la question centrale de la science économique ?</p>
+    <div class="opts" id="qi1">
+      <div class="opt" onclick="pick(this,'qi1','A')"><div class="opt-l">A</div><span>Comment font société les individus ?</span></div>
+      <div class="opt" onclick="pick(this,'qi1','B')"><div class="opt-l">B</div><span>Comment se conquiert le pouvoir politique ?</span></div>
+      <div class="opt" onclick="pick(this,'qi1','C')"><div class="opt-l">C</div><span>Comment allouer efficacement des ressources rares ? ✓</span></div>
+      <div class="opt" onclick="pick(this,'qi1','D')"><div class="opt-l">D</div><span>Comment expliquer les comportements électoraux ?</span></div>
+    </div>
+    <div class="fb" id="fqi1A">❌ "Comment fait-on société ?" → C'est la question de la <strong>sociologie</strong>.</div>
+    <div class="fb" id="fqi1B">❌ "Comment se conquiert le pouvoir ?" → C'est la question de la <strong>science politique</strong>.</div>
+    <div class="fb" id="fqi1C">✅ Exact ! L'économie s'interroge sur l'<strong>allocation efficace des ressources rares</strong> (argent, temps, matières premières…).</div>
+    <div class="fb" id="fqi1D">❌ Le comportement électoral relève de la <strong>science politique</strong> et de la sociologie électorale.</div>
+  </div>
+  <div class="q-block">
+    <p>2. Un statisticien remarque que les ventes de crème solaire et les noyades augmentent en même temps. Quelle conclusion peut-on en tirer ?</p>
+    <div class="opts" id="qi2">
+      <div class="opt" onclick="pick(this,'qi2','A')"><div class="opt-l">A</div><span>La crème solaire cause les noyades</span></div>
+      <div class="opt" onclick="pick(this,'qi2','B')"><div class="opt-l">B</div><span>Il y a une corrélation, mais la vraie cause est la chaleur estivale qui explique les deux ✓</span></div>
+      <div class="opt" onclick="pick(this,'qi2','C')"><div class="opt-l">C</div><span>Les deux phénomènes sont totalement indépendants</span></div>
+      <div class="opt" onclick="pick(this,'qi2','D')"><div class="opt-l">D</div><span>Les noyades causent l'achat de crème solaire</span></div>
+    </div>
+    <div class="fb" id="fqi2A">❌ C'est un raisonnement causal erroné. La corrélation ne prouve pas la causalité !</div>
+    <div class="fb" id="fqi2B">✅ Parfait ! Les deux phénomènes sont corrélés mais c'est la <strong>chaleur</strong> (variable cachée = facteur confondant) qui explique les deux. C'est l'exemple type du piège corrélation/causalité.</div>
+    <div class="fb" id="fqi2C">❌ Ils sont statistiquement liés (corrélation), mais sans lien de causalité direct.</div>
+    <div class="fb" id="fqi2D">❌ Le raisonnement est inversé et toujours incorrect. Ce sont les deux phénomènes d'été.</div>
+  </div>
+  <p style="font-weight:600;margin-bottom:.8rem;color:var(--white)">Vrai ou Faux ?</p>
+  <div class="vf-item"><div class="vf-text">En sciences sociales, un modèle doit être parfaitement réaliste pour être utile.</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,false)">Vrai</button><button class="vf-btn" onclick="vf(this,true)">Faux</button></div><div class="vf-res" id="vf_i1"></div></div>
+  <div class="vf-item"><div class="vf-text">La sociologie cherche à expliquer les comportements sociaux des individus.</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,true)">Vrai</button><button class="vf-btn" onclick="vf(this,false)">Faux</button></div><div class="vf-res" id="vf_i2"></div></div>
+  <div class="vf-item"><div class="vf-text">Une corrélation entre deux variables prouve automatiquement un lien de causalité.</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,false)">Vrai</button><button class="vf-btn" onclick="vf(this,true)">Faux</button></div><div class="vf-res" id="vf_i3"></div></div>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     CHAPITRE 1 : RICHESSES & CROISSANCE
+══════════════════════════════════════════════ -->
+
+<div class="div"></div>
+<div id="ch1">
+<div class="sec-head">
+  <div class="sec-icon ico-e">📈</div>
+  <div class="sec-meta">
+    <div class="label label-e">Chapitre 1 · Science Économique</div>
+    <h2>Comment crée-t-on des richesses et comment les mesure-t-on ?</h2>
+    <p>Producteurs, facteurs de production, valeur ajoutée, PIB, croissance, limites écologiques</p>
+  </div>
+</div>
+
+<div class="card ce">
+  <h3>🏭 A. La diversité des producteurs</h3>
+  <div class="imp"><p>Le programme officiel distingue <strong>3 types de producteurs</strong>, et non seulement les entreprises !</p></div>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Type de producteur</th><th>Objectif principal</th><th>Type de production</th><th>Exemples</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Entreprises</strong></td><td>Profit / rentabilité</td><td>Marchande (vendue sur le marché)</td><td>Renault, boulangerie, Amazon</td></tr>
+        <tr><td><strong>Administrations publiques</strong></td><td>Service à la collectivité</td><td>Non marchande (gratuite ou quasi-gratuite)</td><td>Hôpitaux publics, lycées, mairies, armée</td></tr>
+        <tr><td><strong>Économie Sociale et Solidaire (ESS)</strong></td><td>Utilité sociale, profit non prioritaire</td><td>Marchande et non marchande</td><td>Associations, mutuelles, coopératives, fondations</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="def"><p><strong>Production marchande :</strong> Production vendue sur un marché à un prix couvrant les coûts. Ex : une voiture, un café.<br><strong>Production non marchande :</strong> Production fournie gratuitement ou à un prix inférieur au coût de revient. Financée par l'impôt. Ex : l'enseignement public.</p></div>
+  <div class="ex"><p><strong>Exemple ESS :</strong> La MAIF est une mutuelle (ESS) qui propose des assurances. Elle ne cherche pas à maximiser les profits mais à servir ses adhérents. Les bénéfices sont réinvestis et non versés à des actionnaires.</p></div>
+</div>
+
+<div class="card ce">
+  <h3>⚙️ B. Les facteurs de production et la combinaison productive</h3>
+  <div class="def"><p>Les <strong>facteurs de production</strong> sont les inputs (entrées) nécessaires pour produire. Le programme officiel en identifie 4 : <strong>travail, capital, technologie, ressources naturelles</strong>.</p></div>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Facteur</th><th>Définition</th><th>Sous-catégories</th><th>Rémunération</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Travail (L)</strong></td><td>Activité humaine productive</td><td>Qualifié / non qualifié ; manuel / intellectuel</td><td>Salaire (W)</td></tr>
+        <tr><td><strong>Capital (K)</strong></td><td>Biens durables utilisés pour produire</td><td>Capital fixe (machines, bâtiments) / Capital circulant (matières premières)</td><td>Profit, dividendes</td></tr>
+        <tr><td><strong>Technologie</strong></td><td>Savoir-faire, procédés, brevets, R&D</td><td>Innovations de produit / de procédé</td><td>Royalties, brevets</td></tr>
+        <tr><td><strong>Ressources naturelles</strong></td><td>Matières premières de la nature</td><td>Renouvelables (forêts) / Non renouvelables (pétrole, charbon)</td><td>Rente</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="imp"><p>La <strong>combinaison productive</strong> est le choix entre capital et travail pour produire. Substitution K/L : un robot (K) peut remplacer des ouvriers (L). Complémentarité : un pilote (L) a besoin d'un avion (K).</p></div>
+</div>
+
+<div class="card ce">
+  <h3>💰 C. Les indicateurs de création de richesse d'une entreprise</h3>
+  <div class="calcbox"><p><strong>Chiffre d'affaires (CA)</strong> = Prix × Quantités vendues<br>
+  <strong>Valeur Ajoutée (VA)</strong> = CA − Consommations Intermédiaires (CI)<br>
+  <strong>Bénéfice</strong> = CA − Coûts totaux (CI + salaires + impôts + amortissements)</p></div>
+  <div class="def"><p>Les <strong>consommations intermédiaires (CI)</strong> sont les biens et services achetés et détruits ou transformés pendant le processus de production (farine pour un boulanger, acier pour un constructeur auto).</p></div>
+  <div class="ex"><p><strong>Exemple numérique :</strong> Un menuisier achète du bois (800€), des vis et colle (100€) et vend des meubles pour 3 000€.<br>→ CA = 3 000€ / CI = 900€<br>→ <strong>VA = 3 000 − 900 = 2 100€</strong><br>Cette VA va payer les salaires, les charges, les impôts et laisser un bénéfice.</p></div>
+
+  <!-- CALCULATEUR INTERACTIF VA -->
+
+  <div class="calc-inter">
+    <p style="font-weight:600;margin-bottom:1rem;color:var(--eco)">🧮 Calculateur interactif — Valeur Ajoutée</p>
+    <div class="calc-row">
+      <div class="calc-field"><label>Chiffre d'affaires (€)</label><input type="number" id="ca" placeholder="ex: 50000"></div>
+      <div class="calc-field"><label>Consommations intermédiaires (€)</label><input type="number" id="ci" placeholder="ex: 20000"></div>
+    </div>
+    <button class="btn-calc" onclick="calcVA()">Calculer la VA</button>
+    <div class="calc-result" id="res-va"></div>
+  </div>
+</div>
+
+<div class="card ce">
+  <h3>🌍 D. Le PIB et la mesure de la croissance économique</h3>
+  <div class="def"><p>Le <strong>Produit Intérieur Brut (PIB)</strong> est la somme de toutes les <strong>valeurs ajoutées</strong> produites sur le territoire national pendant une période donnée (1 an). C'est l'indicateur de richesse nationale le plus utilisé.</p></div>
+  <div class="calcbox"><p><strong>PIB = Somme des VA de tous les producteurs du territoire</strong><br>
+  <strong>Taux de croissance du PIB</strong> = [(PIB<sub>N</sub> − PIB<sub>N-1</sub>) / PIB<sub>N-1</sub>] × 100</p></div>
+  <div class="ex"><p>En 2022, le PIB de la France = 2 640 Md€. En 2023 = 2 800 Md€.<br>
+  Taux de croissance = [(2800 − 2640) / 2640] × 100 = [160/2640] × 100 ≈ <strong>+6,1%</strong> (en valeur nominale)</p></div>
+
+  <!-- CALCULATEUR TAUX CROISSANCE -->
+
+  <div class="calc-inter">
+    <p style="font-weight:600;margin-bottom:1rem;color:var(--eco)">🧮 Calculateur — Taux de croissance du PIB</p>
+    <div class="calc-row">
+      <div class="calc-field"><label>PIB Année N-1 (Md€)</label><input type="number" id="pib1" placeholder="ex: 2640"></div>
+      <div class="calc-field"><label>PIB Année N (Md€)</label><input type="number" id="pib2" placeholder="ex: 2800"></div>
+    </div>
+    <button class="btn-calc" onclick="calcCroissance()">Calculer</button>
+    <div class="calc-result" id="res-croiss"></div>
+  </div>
+
+  <h4 style="margin:1.5rem 0 .8rem;color:var(--eco)">Les grandes tendances de la croissance mondiale</h4>
+  <div class="chips">
+    <span class="chip chip-g">Croissance nulle ou faible avant 1750</span>
+    <span class="chip chip-e">Révolution industrielle (1760-1850) : décollage</span>
+    <span class="chip chip-e">30 Glorieuses (1945-1973) : +5%/an en France</span>
+    <span class="chip chip-s">Choc pétrolier 1973 : ralentissement</span>
+    <span class="chip chip-s">Crise 2008-2009 : récession mondiale</span>
+    <span class="chip chip-s">Covid 2020 : -8% en France</span>
+  </div>
+
+  <div class="imp"><p>La croissance est un phénomène <strong>récent</strong> (post-révolution industrielle), <strong>inégal</strong> (les pays riches croissent moins vite que les pays émergents en %) et <strong>irrégulier</strong> (crises, récessions). La croissance mondiale a été d'environ 3%/an en moyenne depuis 1950.</p></div>
+</div>
+
+<div class="card ce">
+  <h3>⚠️ E. Les limites du PIB et les limites écologiques de la croissance</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Limite du PIB</th><th>Explication</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Ne mesure pas les inégalités</strong></td><td>Un PIB élevé peut coexister avec de fortes inégalités de revenus. Le PIB/habitant masque la distribution.</td></tr>
+        <tr><td><strong>Ne mesure pas le bien-être</strong></td><td>Bonheur, santé mentale, qualité des relations sociales ne sont pas dans le PIB.</td></tr>
+        <tr><td><strong>Comptabilise le "mal"</strong></td><td>Un accident de voiture crée du PIB (réparations, soins). Une guerre crée du PIB (armement).</td></tr>
+        <tr><td><strong>Ignore la production domestique</strong></td><td>Cuisiner à la maison, s'occuper d'enfants = zéro PIB, mais vraie richesse.</td></tr>
+        <tr><td><strong>Ignore l'environnement</strong></td><td>La destruction du capital naturel n'est pas soustrait du PIB.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="imp"><p><strong>Limites écologiques de la croissance :</strong> La croissance infinie sur une planète aux ressources finies est impossible. Les problèmes : épuisement des ressources non renouvelables (pétrole, gaz), changement climatique (CO₂), perte de biodiversité, pollution des sols et de l'eau. Ces externalités négatives menacent le modèle actuel de croissance.</p></div>
+  <details><summary>Les indicateurs alternatifs au PIB</summary><div>
+    <p>📊 <strong>IDH (Indice de Développement Humain, ONU 1990)</strong> : combine espérance de vie, niveau d'éducation et revenu par habitant. La Norvège est souvent 1ère.</p>
+    <p>😊 <strong>BNB (Bonheur National Brut, Bhoutan)</strong> : intègre la gouvernance, l'environnement, la culture et le bien-être psychologique.</p>
+    <p>🌿 <strong>Empreinte écologique</strong> : mesure la pression sur les ressources naturelles de la planète. Si > 1 Terre, la croissance n'est pas soutenable.</p>
+    <p>📈 <strong>PIB vert</strong> : PIB corrigé des dégradations environnementales. En baisse dans de nombreux pays riches.</p>
+  </div></details>
+</div>
+
+<!-- EXOS CH1 -->
+
+<div class="exo">
+  <h4>✏️ Exercices — Richesses & Croissance</h4>
+  <div class="q-block">
+    <p>1. Une usine achète 30 000€ de matières premières, 10 000€ d'énergie, et vend sa production 80 000€. Quelle est sa valeur ajoutée ?</p>
+    <div class="opts" id="q1">
+      <div class="opt" onclick="pick(this,'q1','A')"><div class="opt-l">A</div><span>80 000€</span></div>
+      <div class="opt" onclick="pick(this,'q1','B')"><div class="opt-l">B</div><span>40 000€ ✓</span></div>
+      <div class="opt" onclick="pick(this,'q1','C')"><div class="opt-l">C</div><span>50 000€</span></div>
+      <div class="opt" onclick="pick(this,'q1','D')"><div class="opt-l">D</div><span>70 000€</span></div>
+    </div>
+    <div class="fb" id="fq1A">❌ 80 000€ c'est le CA. VA = CA − CI = 80 000 − (30 000 + 10 000) = 40 000€</div>
+    <div class="fb" id="fq1B">✅ Exact ! VA = 80 000 − 30 000 − 10 000 = <strong>40 000€</strong>. On retire TOUTES les consommations intermédiaires.</div>
+    <div class="fb" id="fq1C">❌ Tu n'as soustrait qu'une partie des CI. Il faut soustraire les matières premières ET l'énergie : 80 000 − 40 000 = 40 000€.</div>
+    <div class="fb" id="fq1D">❌ Tu n'as soustrait que les matières premières (10 000€). N'oublie pas l'énergie (10 000€) qui est aussi une CI.</div>
+  </div>
+  <div class="q-block">
+    <p>2. Le PIB d'un pays passe de 500 à 510 Md€. Quel est le taux de croissance ?</p>
+    <div class="opts" id="q2">
+      <div class="opt" onclick="pick(this,'q2','A')"><div class="opt-l">A</div><span>2% ✓</span></div>
+      <div class="opt" onclick="pick(this,'q2','B')"><div class="opt-l">B</div><span>10%</span></div>
+      <div class="opt" onclick="pick(this,'q2','C')"><div class="opt-l">C</div><span>0,2%</span></div>
+      <div class="opt" onclick="pick(this,'q2','D')"><div class="opt-l">D</div><span>102%</span></div>
+    </div>
+    <div class="fb" id="fq2A">✅ Oui ! [(510−500)/500]×100 = [10/500]×100 = <strong>2%</strong>. Croissance modérée.</div>
+    <div class="fb" id="fq2B">❌ [(10/500)×100] = 2%, pas 10%. Tu as oublié de diviser par 500.</div>
+    <div class="fb" id="fq2C">❌ [(10/500)×100] = 2%. Tu as mal placé la virgule.</div>
+    <div class="fb" id="fq2D">❌ 102% signifierait que le PIB a plus que doublé. Ici il ne croît que de 2%.</div>
+  </div>
+  <div class="q-block">
+    <p>3. Laquelle de ces organisations fait partie de l'Économie Sociale et Solidaire ?</p>
+    <div class="opts" id="q3">
+      <div class="opt" onclick="pick(this,'q3','A')"><div class="opt-l">A</div><span>LVMH (groupe de luxe coté en bourse)</span></div>
+      <div class="opt" onclick="pick(this,'q3','B')"><div class="opt-l">B</div><span>La Poste (entreprise publique)</span></div>
+      <div class="opt" onclick="pick(this,'q3','C')"><div class="opt-l">C</div><span>Les Restos du Cœur (association) ✓</span></div>
+      <div class="opt" onclick="pick(this,'q3','D')"><div class="opt-l">D</div><span>Le ministère de l'Éducation nationale</span></div>
+    </div>
+    <div class="fb" id="fq3A">❌ LVMH est une grande entreprise capitaliste classique cotée en bourse. Son objectif premier est le profit.</div>
+    <div class="fb" id="fq3B">❌ La Poste est une entreprise publique (administration), pas ESS.</div>
+    <div class="fb" id="fq3C">✅ Exact ! Les Restos du Cœur sont une <strong>association</strong> : organisation à but non lucratif, utilité sociale prioritaire → ESS.</div>
+    <div class="fb" id="fq3D">❌ Le ministère est une administration publique qui produit de façon non marchande.</div>
+  </div>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     CHAPITRE 2 : MARCHÉS ET PRIX
+══════════════════════════════════════════════ -->
+
+<div class="div"></div>
+<div id="ch2">
+<div class="sec-head">
+  <div class="sec-icon ico-e">🛒</div>
+  <div class="sec-meta">
+    <div class="label label-e">Chapitre 2 · Science Économique</div>
+    <h2>Comment se forment les prix sur un marché ?</h2>
+    <p>Offre, demande, prix d'équilibre, effets des taxes et subventions, défaillances</p>
+  </div>
+</div>
+
+<div class="card ce">
+  <h3>🔄 A. Qu'est-ce qu'un marché ?</h3>
+  <div class="def"><p>Un <strong>marché</strong> est un mécanisme de coordination par les prix qui permet la rencontre entre des offreurs (vendeurs) et des demandeurs (acheteurs) pour l'échange d'un bien, d'un service ou d'un facteur de production.</p></div>
+  <div class="ex"><p><strong>Illustration par des exemples variés :</strong><br>
+  🍅 Marché des tomates au marché du dimanche → marché local, physique<br>
+  🖥️ Marché des actions à la Bourse → marché financier, dématérialisé<br>
+  👷 Marché du travail → les entreprises (demandeurs de travail) cherchent des salariés (offreurs de travail)<br>
+  🏠 Marché immobilier → bailleurs et acheteurs potentiels négocient un prix</p></div>
+  <div class="imp"><p>Attention ! Sur le <strong>marché du travail</strong>, les rôles s'inversent : ce sont les <em>travailleurs</em> qui offrent leur force de travail et les <em>entreprises</em> qui demandent du travail.</p></div>
+</div>
+
+<div class="card ce">
+  <h3>📉📈 B. La loi de l'offre et de la demande</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th></th><th>Courbe de demande (D)</th><th>Courbe d'offre (O)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Acteur</strong></td><td>Acheteurs / consommateurs</td><td>Vendeurs / producteurs</td></tr>
+        <tr><td><strong>Relation prix/quantité</strong></td><td>Prix ↑ → Quantité demandée ↓ (relation inverse)</td><td>Prix ↑ → Quantité offerte ↑ (relation directe)</td></tr>
+        <tr><td><strong>Forme de la courbe</strong></td><td>Décroissante (pente négative)</td><td>Croissante (pente positive)</td></tr>
+        <tr><td><strong>Raisonnement</strong></td><td>Plus c'est cher, moins on achète</td><td>Plus c'est cher, plus les producteurs sont incités à vendre</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="schema">
+    <div class="schema-title">Formation du prix d'équilibre (modèle simple)</div>
+    <div class="flow">
+      <div class="fbox fp">Prix trop bas</div><div class="farrow">→</div>
+      <div class="fbox fs">Demande > Offre (pénurie)</div><div class="farrow">→</div>
+      <div class="fbox fc">Prix remonte</div>
+    </div>
+    <div style="margin:.6rem 0;font-size:.8rem;color:var(--muted)">⬇</div>
+    <div class="flow">
+      <div class="fbox fe">Prix d'ÉQUILIBRE</div><div class="farrow">=</div>
+      <div class="fbox fe">Offre = Demande</div>
+    </div>
+    <div style="margin:.6rem 0;font-size:.8rem;color:var(--muted)">⬆</div>
+    <div class="flow">
+      <div class="fbox fp">Prix trop élevé</div><div class="farrow">→</div>
+      <div class="fbox fs">Offre > Demande (surplus)</div><div class="farrow">→</div>
+      <div class="fbox fc">Prix baisse</div>
+    </div>
+  </div>
+  <div class="calcbox"><p>Au prix d'équilibre P* : Quantité offerte (Qo) = Quantité demandée (Qd) → le marché se "vide".<br>C'est ce qu'on appelle la <strong>loi du marché</strong> ou l'équilibre walrasien.</p></div>
+</div>
+
+<div class="card ce">
+  <h3>🧾 C. Effets d'une taxe ou d'une subvention sur l'équilibre</h3>
+  <div class="def"><p>Une <strong>taxe</strong> est un prélèvement obligatoire de l'État sur une activité économique. Une <strong>subvention</strong> est une aide financière accordée par l'État à un producteur ou consommateur.</p></div>
+  <div class="schema">
+    <div class="schema-title">Effet d'une taxe sur un marché</div>
+    <div class="flow">
+      <div class="fbox fs">État impose une taxe</div><div class="farrow">→</div>
+      <div class="fbox fs">Coûts de production ↑ pour les offreurs</div><div class="farrow">→</div>
+      <div class="fbox fs">Offre se déplace ↓ (moins de Q pour chaque P)</div><div class="farrow">→</div>
+      <div class="fbox fs">Prix d'équilibre ↑ et Quantité ↓</div>
+    </div>
+    <p style="margin-top:1rem;color:var(--muted);font-size:.84rem">Exemple : une taxe sur le tabac → prix cigarettes ↑ → consommation ↓ (objectif de santé publique)</p>
+  </div>
+  <div class="schema" style="margin-top:1rem">
+    <div class="schema-title">Effet d'une subvention sur un marché</div>
+    <div class="flow">
+      <div class="fbox fe">État verse une subvention</div><div class="farrow">→</div>
+      <div class="fbox fe">Coûts de production ↓ pour les offreurs</div><div class="farrow">→</div>
+      <div class="fbox fe">Offre se déplace ↑ (plus de Q pour chaque P)</div><div class="farrow">→</div>
+      <div class="fbox fe">Prix d'équilibre ↓ et Quantité ↑</div>
+    </div>
+    <p style="margin-top:1rem;color:var(--muted);font-size:.84rem">Exemple : subvention aux énergies renouvelables → prix de l'électricité solaire ↓ → adoption plus large</p>
+  </div>
+  <div class="ex"><p><strong>Cas réel — Taxe carbone :</strong> Une taxe sur le CO₂ renchérit les énergies fossiles. Les entreprises et ménages sont incités à consommer moins de pétrole/gaz et à adopter des alternatives plus propres. C'est le principe du "pollueur-payeur".</p></div>
+</div>
+
+<!-- EXOS CH2 -->
+
+<div class="exo">
+  <h4>✏️ Exercices — Marchés & Prix</h4>
+  <div class="q-block">
+    <p>1. Sur un marché, si le prix du blé augmente fortement, que va-t-il se passer du côté de l'offre ?</p>
+    <div class="opts" id="q4">
+      <div class="opt" onclick="pick(this,'q4','A')"><div class="opt-l">A</div><span>Les agriculteurs vont réduire leur production de blé</span></div>
+      <div class="opt" onclick="pick(this,'q4','B')"><div class="opt-l">B</div><span>Les agriculteurs vont augmenter leur production de blé ✓</span></div>
+      <div class="opt" onclick="pick(this,'q4','C')"><div class="opt-l">C</div><span>La production de blé reste inchangée</span></div>
+      <div class="opt" onclick="pick(this,'q4','D')"><div class="opt-l">D</div><span>Les agriculteurs quittent le marché</span></div>
+    </div>
+    <div class="fb" id="fq4A">❌ C'est l'inverse ! La loi de l'offre : Prix ↑ → Quantité offerte ↑. Les agriculteurs sont incités à produire davantage.</div>
+    <div class="fb" id="fq4B">✅ Correct ! Loi de l'offre : prix ↑ → offre ↑. Un prix élevé est un signal profitable pour les producteurs.</div>
+    <div class="fb" id="fq4C">❌ Non, l'offre réagit aux variations de prix selon la loi de l'offre.</div>
+    <div class="fb" id="fq4D">❌ Un prix élevé incite à rester sur le marché et même à y attirer de nouveaux producteurs.</div>
+  </div>
+  <div class="q-block">
+    <p>2. L'État impose une taxe sur les cigarettes. Quel est l'effet attendu sur le marché ?</p>
+    <div class="opts" id="q5">
+      <div class="opt" onclick="pick(this,'q5','A')"><div class="opt-l">A</div><span>Le prix baisse et la quantité augmente</span></div>
+      <div class="opt" onclick="pick(this,'q5','B')"><div class="opt-l">B</div><span>Le prix augmente et la quantité diminue ✓</span></div>
+      <div class="opt" onclick="pick(this,'q5','C')"><div class="opt-l">C</div><span>Aucun effet, le marché reste à l'équilibre</span></div>
+      <div class="opt" onclick="pick(this,'q5','D')"><div class="opt-l">D</div><span>La demande augmente car le produit est plus valorisé</span></div>
+    </div>
+    <div class="fb" id="fq5A">❌ C'est l'effet d'une subvention, pas d'une taxe ! La taxe augmente les coûts → prix monte → demande baisse.</div>
+    <div class="fb" id="fq5B">✅ Exact ! Taxe → coûts ↑ → offre ↓ → prix d'équilibre ↑ → quantité demandée ↓. C'est l'objectif de santé publique.</div>
+    <div class="fb" id="fq5C">❌ Une taxe déplace la courbe d'offre. Le nouvel équilibre est différent.</div>
+    <div class="fb" id="fq5D">❌ Un prix plus élevé réduit la demande (loi de la demande), sauf cas exceptionnel comme l'effet Veblen pour les biens de luxe.</div>
+  </div>
+  <p style="font-weight:600;margin-bottom:.8rem;color:var(--white)">Vrai ou Faux ?</p>
+  <div class="vf-item"><div class="vf-text">Sur le marché du travail, les entreprises sont les offreurs de travail.</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,false)">Vrai</button><button class="vf-btn" onclick="vf(this,true)">Faux</button></div><div class="vf-res"></div></div>
+  <div class="vf-item"><div class="vf-text">Une subvention accordée aux producteurs d'énergie solaire tend à faire baisser le prix de l'énergie solaire.</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,true)">Vrai</button><button class="vf-btn" onclick="vf(this,false)">Faux</button></div><div class="vf-res"></div></div>
+  <div class="vf-item"><div class="vf-text">Au prix d'équilibre, la quantité offerte est égale à la quantité demandée.</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,true)">Vrai</button><button class="vf-btn" onclick="vf(this,false)">Faux</button></div><div class="vf-res"></div></div>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     CHAPITRE 3 : SOCIALISATION
+══════════════════════════════════════════════ -->
+
+<div class="div"></div>
+<div id="ch3">
+<div class="sec-head">
+  <div class="sec-icon ico-s">🌱</div>
+  <div class="sec-meta">
+    <div class="label label-s">Chapitre 3 · Sociologie</div>
+    <h2>Comment devenons-nous des acteurs sociaux ?</h2>
+    <p>Socialisation, normes, valeurs, instances, socialisation différenciée selon le genre et le milieu social</p>
+  </div>
+</div>
+
+<div class="card cs">
+  <h3>🌱 A. La socialisation : définition et enjeux</h3>
+  <div class="def"><p>La <strong>socialisation</strong> est le processus par lequel un individu intériorise les normes, valeurs, comportements et façons de voir le monde propres à sa société et à ses groupes d'appartenance. C'est ce qui fait de nous des êtres sociaux.</p></div>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Concept</th><th>Définition précise</th><th>Exemple</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Valeur</strong></td><td>Idéal abstrait partagé, principe directeur qui oriente les comportements</td><td>Égalité, liberté, respect, solidarité, honnêteté</td></tr>
+        <tr><td><strong>Norme</strong></td><td>Règle de comportement concrète, découlant d'une valeur, qui définit ce qui est attendu ou interdit</td><td>"Tu ne voleras pas" (norme découlant de la valeur honnêteté)</td></tr>
+        <tr><td><strong>Sanction positive</strong></td><td>Récompense accordée au respect des normes (formelle ou informelle)</td><td>Diplôme, promotion, félicitations, admiration sociale</td></tr>
+        <tr><td><strong>Sanction négative</strong></td><td>Punition infligée en cas de non-respect des normes</td><td>Amende, prison, exclusion du groupe, réprobation sociale</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card cs">
+  <h3>📅 B. Socialisation primaire et secondaire</h3>
+  <div class="schema">
+    <div class="schema-title">Les deux grandes étapes de la socialisation</div>
+    <div class="flow">
+      <div class="fbox fs" style="text-align:left;min-width:200px"><strong>Socialisation primaire</strong><br><small>0 → 12 ans environ<br>Famille, école maternelle/primaire<br>Acquisition des bases : langue, manières, émotions</small></div>
+      <div class="farrow">→</div>
+      <div class="fbox fp" style="text-align:left;min-width:200px"><strong>Socialisation secondaire</strong><br><small>Adolescence → vie adulte<br>École, pairs, médias, travail, couple...<br>Intégration de rôles sociaux nouveaux</small></div>
+    </div>
+  </div>
+  <div class="imp"><p>La socialisation n'est pas un processus figé. Tout au long de la vie, on peut être re-socialisé lors de ruptures (déménagement, conversion religieuse, retraite, emprisonnement). C'est la <strong>resocialisation</strong>.</p></div>
+</div>
+
+<div class="card cs">
+  <h3>👤 C. Les instances de socialisation (agents de socialisation)</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Instance</th><th>Rôle dans la socialisation</th><th>Remarques</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Famille</strong></td><td>Première et principale instance. Transmet la langue, les valeurs, les pratiques culturelles, le rapport au corps</td><td>Varie selon la structure familiale et le milieu social</td></tr>
+        <tr><td><strong>École</strong></td><td>Transmet savoirs, normes civiques, discipline, rapport à l'autorité et aux règles formelles</td><td>Lieu de socialisation secondaire et de reproduction sociale (Bourdieu)</td></tr>
+        <tr><td><strong>Groupe de pairs</strong></td><td>Socialisation horizontale : normes vestimentaires, langages, codes sociaux, valeurs de solidarité</td><td>Très fort à l'adolescence ; peut contredire la socialisation familiale</td></tr>
+        <tr><td><strong>Médias / réseaux sociaux</strong></td><td>Diffusent des représentations du monde, des modes, des valeurs à grande échelle</td><td>Rôle croissant ; risque de bulles informationnelles</td></tr>
+        <tr><td><strong>Milieu professionnel</strong></td><td>Intégration des normes du travail, de la hiérarchie, d'une culture de métier</td><td>Forte socialisation secondaire (ex. : médecins, militaires)</td></tr>
+        <tr><td><strong>Religion / associations</strong></td><td>Transmission de valeurs morales, rituels, appartenance communautaire</td><td>Peut renforcer ou contredire d'autres instances</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card cs">
+  <h3>♀♂ D. La socialisation différenciée : genre et milieu social</h3>
+  <p style="color:#c5c8df;margin-bottom:1rem">Le programme insiste sur le fait que la socialisation <strong>n'est pas identique pour tous</strong>. Elle varie selon le genre et le milieu social.</p>
+
+  <h4 style="color:var(--soc);margin:.8rem 0 .5rem">D.1 – Socialisation et genre</h4>
+  <div class="def"><p>La <strong>socialisation de genre</strong> désigne les processus par lesquels les individus intériorisent les normes, attitudes et comportements considérés comme appropriés à leur sexe dans une société donnée. Le genre est ainsi en partie une <strong>construction sociale</strong>.</p></div>
+  <div class="ex"><p>🎀 Dès la naissance : couleur des habits (rose/bleu), prénom, type de jouets (poupée/voiture).<br>
+  🧸 École : les filles sont souvent encouragées davantage dans les lettres, les garçons en maths/sport (stéréotypes de genre).<br>
+  📺 Médias : représentations différenciées des rôles féminins et masculins.<br>
+  → Ces processus contribuent aux <strong>inégalités de genre</strong> observées dans la vie adulte (travail, salaire, charges domestiques).</p></div>
+
+  <h4 style="color:var(--soc);margin:1.2rem 0 .5rem">D.2 – Socialisation et milieu social</h4>
+  <div class="def"><p>Le <strong>milieu social</strong> d'origine influence profondément la socialisation. Pierre Bourdieu parle d'<strong>habitus</strong> : un système de dispositions durables (façons de penser, de parler, de se comporter) acquis par socialisation dans un milieu donné.</p></div>
+  <div class="ex"><p>Un enfant de cadre supérieur est plus souvent emmené au musée, au théâtre, dans des voyages → acquisition d'un <strong>capital culturel</strong> valorisé à l'école.<br>
+  Un enfant d'ouvrier peut avoir des dispositions différentes (rapport au corps, à l'autorité, à l'avenir) qui influencent ses choix scolaires et professionnels.<br>
+  → Ce n'est pas une fatalité mais une tendance statistique documentée.</p></div>
+  <div class="imp"><p>La socialisation n'est pas un simple "conditionnement". Les individus peuvent s'adapter, résister ou même transformer les normes qu'ils ont reçues. C'est le débat entre <strong>déterminisme social</strong> et <strong>libre arbitre</strong> en sociologie.</p></div>
+</div>
+
+<!-- EXOS CH3 -->
+
+<div class="exo">
+  <h4>✏️ Exercices — Socialisation</h4>
+  <div class="q-block">
+    <p>1. Emma, 16 ans, adopte les goûts musicaux de son groupe d'amis et commence à s'habiller comme eux. Quelle instance de socialisation est principalement en jeu ?</p>
+    <div class="opts" id="q6">
+      <div class="opt" onclick="pick(this,'q6','A')"><div class="opt-l">A</div><span>La famille</span></div>
+      <div class="opt" onclick="pick(this,'q6','B')"><div class="opt-l">B</div><span>Le groupe de pairs ✓</span></div>
+      <div class="opt" onclick="pick(this,'q6','C')"><div class="opt-l">C</div><span>L'école</span></div>
+      <div class="opt" onclick="pick(this,'q6','D')"><div class="opt-l">D</div><span>Le milieu professionnel</span></div>
+    </div>
+    <div class="fb" id="fq6A">❌ La famille peut influencer, mais ici c'est le groupe d'amis qui modèle ses goûts.</div>
+    <div class="fb" id="fq6B">✅ Oui ! Le <strong>groupe de pairs</strong> est une instance de socialisation horizontale très puissante à l'adolescence.</div>
+    <div class="fb" id="fq6C">❌ L'école transmet principalement des savoirs et normes civiques, pas les goûts musicaux entre amis.</div>
+    <div class="fb" id="fq6D">❌ Emma a 16 ans et n'est pas encore dans le milieu professionnel.</div>
+  </div>
+  <div class="q-block">
+    <p>2. Pierre Bourdieu appelle "habitus" le fait que :</p>
+    <div class="opts" id="q7">
+      <div class="opt" onclick="pick(this,'q7','A')"><div class="opt-l">A</div><span>Chaque individu choisit librement ses comportements indépendamment de son milieu</span></div>
+      <div class="opt" onclick="pick(this,'q7','B')"><div class="opt-l">B</div><span>Les individus acquièrent par socialisation des dispositions durables qui guident leurs comportements ✓</span></div>
+      <div class="opt" onclick="pick(this,'q7','C')"><div class="opt-l">C</div><span>La socialisation est la même pour tout le monde dans une société donnée</span></div>
+      <div class="opt" onclick="pick(this,'q7','D')"><div class="opt-l">D</div><span>L'habitus est un lieu de résidence</span></div>
+    </div>
+    <div class="fb" id="fq7A">❌ Bourdieu défend une position plus déterministe : nos comportements sont largement influencés par notre milieu social.</div>
+    <div class="fb" id="fq7B">✅ Exact ! L'habitus = ensemble de <strong>dispositions durables</strong> (goûts, attitudes, façons de faire) incorporées par la socialisation dans un milieu social donné.</div>
+    <div class="fb" id="fq7C">❌ Bourdieu montre au contraire que la socialisation est différenciée selon le milieu social.</div>
+    <div class="fb" id="fq7D">❌ "Habitus" vient du latin "habere" (avoir) et désigne des dispositions, pas un lieu.</div>
+  </div>
+  <p style="font-weight:600;margin-bottom:.8rem;color:var(--white)">Vrai ou Faux ?</p>
+  <div class="vf-item"><div class="vf-text">La socialisation primaire a lieu principalement dans le milieu professionnel.</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,false)">Vrai</button><button class="vf-btn" onclick="vf(this,true)">Faux</button></div><div class="vf-res"></div></div>
+  <div class="vf-item"><div class="vf-text">Les différences de comportement entre filles et garçons s'expliquent en partie par une socialisation de genre différenciée.</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,true)">Vrai</button><button class="vf-btn" onclick="vf(this,false)">Faux</button></div><div class="vf-res"></div></div>
+  <div class="vf-item"><div class="vf-text">Une sanction positive peut être informelle (ex : un regard admiratif d'amis).</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,true)">Vrai</button><button class="vf-btn" onclick="vf(this,false)">Faux</button></div><div class="vf-res"></div></div>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     CHAPITRE 4 : VIE POLITIQUE
+══════════════════════════════════════════════ -->
+
+<div class="div"></div>
+<div id="ch4">
+<div class="sec-head">
+  <div class="sec-icon ico-p">🏛️</div>
+  <div class="sec-meta">
+    <div class="label label-p">Chapitre 4 · Science Politique</div>
+    <h2>Comment s'organise la vie politique ?</h2>
+    <p>Pouvoir politique, Ve République, modes de scrutin, acteurs de la vie politique</p>
+  </div>
+</div>
+
+<div class="card cp">
+  <h3>👑 A. Les spécificités du pouvoir politique</h3>
+  <div class="def"><p>Le <strong>pouvoir politique</strong> est la capacité de prendre des décisions qui s'imposent à l'ensemble d'une collectivité et de les faire respecter. Il se distingue des autres formes de pouvoir (parental, religieux, économique) par son caractère <strong>général</strong> et <strong>coercitif</strong>.</p></div>
+  <div class="def"><p>Selon Max Weber, l'État dispose du <strong>monopole de la violence physique légitime</strong> : seul l'État peut légalement recourir à la force (armée, police, justice) pour faire respecter ses décisions sur un territoire.</p></div>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Type de légitimité (Weber)</th><th>Fondement</th><th>Exemple</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Traditionnelle</strong></td><td>Coutumes, traditions ancestrales</td><td>Monarchie héréditaire</td></tr>
+        <tr><td><strong>Charismatique</strong></td><td>Qualités extraordinaires d'un leader</td><td>De Gaulle, Churchill</td></tr>
+        <tr><td><strong>Légale-rationnelle</strong></td><td>Règles formelles, lois, procédures</td><td>Démocratie moderne, élections</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card cp">
+  <h3>🇫🇷 B. Les institutions politiques de la Ve République</h3>
+  <div class="imp"><p>La <strong>Ve République</strong> est fondée en 1958 par le général de Gaulle. Elle est caractérisée par un régime <strong>semi-présidentiel</strong> : le président a des pouvoirs importants, mais le gouvernement reste responsable devant le Parlement.</p></div>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Institution</th><th>Rôle principal</th><th>Composition</th><th>Mode de désignation</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Président de la République</strong></td><td>Chef de l'État, garant des institutions, chef des armées, nomme le Premier ministre</td><td>1 personne</td><td>Élu au suffrage universel direct, 5 ans (quinquennat)</td></tr>
+        <tr><td><strong>Premier ministre</strong></td><td>Chef du gouvernement, dirige l'action gouvernementale</td><td>1 personne</td><td>Nommé par le Président</td></tr>
+        <tr><td><strong>Gouvernement</strong></td><td>Exécute les lois, propose des projets de loi, gère les ministères</td><td>Ministres (≈ 15-30)</td><td>Nommés par le Président sur proposition du PM</td></tr>
+        <tr><td><strong>Assemblée nationale</strong></td><td>Vote les lois, contrôle le gouvernement, peut le renverser</td><td>577 députés</td><td>Élus au suffrage universel direct, 5 ans (scrutin majoritaire)</td></tr>
+        <tr><td><strong>Sénat</strong></td><td>Examine et amende les lois (chambre haute)</td><td>348 sénateurs</td><td>Élus au suffrage universel indirect (par grands électeurs), 6 ans</td></tr>
+        <tr><td><strong>Conseil constitutionnel</strong></td><td>Vérifie la conformité des lois à la Constitution</td><td>9 membres</td><td>Nommés (3 par le Président, 3 par l'AN, 3 par le Sénat), 9 ans</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="schema">
+    <div class="schema-title">Séparation des pouvoirs (Montesquieu)</div>
+    <div class="flow">
+      <div class="fbox fe"><strong>Pouvoir législatif</strong><br><small>Vote les lois<br>Assemblée nat. + Sénat</small></div>
+      <div class="farrow">⚖️</div>
+      <div class="fbox fs"><strong>Pouvoir exécutif</strong><br><small>Applique les lois<br>Président + PM + Gouvernement</small></div>
+      <div class="farrow">⚖️</div>
+      <div class="fbox fp"><strong>Pouvoir judiciaire</strong><br><small>Sanctionne les infractions<br>Tribunaux, Cour de cassation</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="card cp">
+  <h3>🗳️ C. Les modes de scrutin : proportionnel vs majoritaire</h3>
+  <div class="def"><p>Un <strong>mode de scrutin</strong> est la règle qui traduit les votes des électeurs en sièges de représentants. Il a un impact majeur sur la composition des assemblées et la vie politique.</p></div>
+  <div class="tw">
+    <table>
+      <thead><tr><th></th><th>Scrutin majoritaire</th><th>Scrutin proportionnel</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Principe</strong></td><td>Le candidat/parti qui obtient le plus de voix gagne <em>tout</em></td><td>Les sièges sont répartis proportionnellement aux votes obtenus</td></tr>
+        <tr><td><strong>Variantes</strong></td><td>À 1 tour (UK), à 2 tours (France législatives)</td><td>À liste nationale, à la plus forte moyenne ou au plus fort reste</td></tr>
+        <tr><td><strong>Avantages</strong></td><td>Donne des majorités stables, gouvernements forts, claire responsabilité</td><td>Représentation fidèle de la diversité politique, tous les votes comptent</td></tr>
+        <tr><td><strong>Inconvénients</strong></td><td>Sous-représente les petits partis, voix "perdues", bipolarisation</td><td>Difficile de former des majorités, coalitions instables</td></tr>
+        <tr><td><strong>Exemples</strong></td><td>Législatives françaises (2 tours), élections US (1 tour)</td><td>Européennes françaises, Israël, Pays-Bas</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="ex"><p><strong>Illustration — Législatives françaises 2024 :</strong> Scrutin majoritaire à 2 tours par circonscription. Un parti peut obtenir 20% des voix nationalement mais très peu de sièges s'il ne domine aucune circonscription. À l'inverse, un parti arrivé 1er dans de nombreuses circonscriptions peut avoir une large majorité même avec ~35% des voix.</p></div>
+</div>
+
+<div class="card cp">
+  <h3>🎭 D. Les acteurs de la vie politique démocratique</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Acteur</th><th>Rôle dans la vie politique</th><th>Exemples</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Partis politiques</strong></td><td>Proposent des programmes, sélectionnent les candidats, encadrent l'électorat, organisent la compétition politique</td><td>Renaissance, RN, PS, LFI, LR</td></tr>
+        <tr><td><strong>Société civile organisée</strong></td><td>Groupes d'intérêt qui cherchent à influencer les politiques sans viser le pouvoir</td><td>Syndicats (CGT, CFDT), patronat (MEDEF), associations (Greenpeace, Amnesty)</td></tr>
+        <tr><td><strong>Médias</strong></td><td>"4e pouvoir" : informent l'opinion publique, enquêtent, organisent le débat démocratique</td><td>Le Monde, BFM TV, Le Canard Enchaîné, réseaux sociaux</td></tr>
+        <tr><td><strong>Citoyens</strong></td><td>Participent via le vote, les pétitions, les manifestations, les associations</td><td>Abstention, vote, militantisme, manifestation</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="imp"><p>La démocratie ne se résume pas au vote. La <strong>participation politique</strong> inclut aussi : voter aux élections, signer une pétition, manifester, militer dans un parti ou une association, boycotter un produit, partager du contenu politique en ligne. Ces formes "non conventionnelles" sont en plein essor, surtout chez les jeunes.</p></div>
+</div>
+
+<!-- EXOS CH4 -->
+
+<div class="exo">
+  <h4>✏️ Exercices — Vie politique</h4>
+  <div class="q-block">
+    <p>1. Qui vote les lois en France ?</p>
+    <div class="opts" id="q8">
+      <div class="opt" onclick="pick(this,'q8','A')"><div class="opt-l">A</div><span>Le Président de la République</span></div>
+      <div class="opt" onclick="pick(this,'q8','B')"><div class="opt-l">B</div><span>Le Parlement (Assemblée nationale + Sénat) ✓</span></div>
+      <div class="opt" onclick="pick(this,'q8','C')"><div class="opt-l">C</div><span>Le Conseil constitutionnel</span></div>
+      <div class="opt" onclick="pick(this,'q8','D')"><div class="opt-l">D</div><span>Le Premier ministre</span></div>
+    </div>
+    <div class="fb" id="fq8A">❌ Le Président <em>promulgue</em> les lois, mais ne les vote pas.</div>
+    <div class="fb" id="fq8B">✅ Exact ! Le <strong>Parlement = pouvoir législatif</strong>. L'Assemblée nationale a le dernier mot en cas de désaccord avec le Sénat.</div>
+    <div class="fb" id="fq8C">❌ Le Conseil constitutionnel vérifie que les lois sont conformes à la Constitution. Il ne les vote pas.</div>
+    <div class="fb" id="fq8D">❌ Le PM dirige l'action gouvernementale et peut déposer des projets de loi, mais le vote appartient au Parlement.</div>
+  </div>
+  <div class="q-block">
+    <p>2. Un parti obtient 30% des voix lors d'élections législatives à scrutin proportionnel. Il obtiendra approximativement :</p>
+    <div class="opts" id="q9">
+      <div class="opt" onclick="pick(this,'q9','A')"><div class="opt-l">A</div><span>100% des sièges, puisqu'il est arrivé premier</span></div>
+      <div class="opt" onclick="pick(this,'q9','B')"><div class="opt-l">B</div><span>0 siège, car 30% est insuffisant</span></div>
+      <div class="opt" onclick="pick(this,'q9','C')"><div class="opt-l">C</div><span>Environ 30% des sièges ✓</span></div>
+      <div class="opt" onclick="pick(this,'q9','D')"><div class="opt-l">D</div><span>La moitié des sièges pour gouverner seul</span></div>
+    </div>
+    <div class="fb" id="fq9A">❌ C'est le principe du scrutin majoritaire. En proportionnel, les sièges reflètent les voix.</div>
+    <div class="fb" id="fq9B">❌ En proportionnel, même les petits partis ont des sièges s'ils dépassent le seuil (souvent 5%). 30% donne environ 30% des sièges.</div>
+    <div class="fb" id="fq9C">✅ C'est le principe du scrutin proportionnel : la représentation est fidèle à la répartition des voix.</div>
+    <div class="fb" id="fq9D">❌ Pour avoir la majorité absolue, il faut 50%+1 des sièges. 30% ne suffit pas.</div>
+  </div>
+  <div class="q-block">
+    <p>3. Les syndicats (comme la CGT ou la CFDT) font partie de :</p>
+    <div class="opts" id="q10">
+      <div class="opt" onclick="pick(this,'q10','A')"><div class="opt-l">A</div><span>Des partis politiques</span></div>
+      <div class="opt" onclick="pick(this,'q10','B')"><div class="opt-l">B</div><span>La société civile organisée ✓</span></div>
+      <div class="opt" onclick="pick(this,'q10','C')"><div class="opt-l">C</div><span>Des institutions de la Ve République</span></div>
+      <div class="opt" onclick="pick(this,'q10','D')"><div class="opt-l">D</div><span>Des médias</span></div>
+    </div>
+    <div class="fb" id="fq10A">❌ Les syndicats ne présentent pas de candidats aux élections et ne cherchent pas à exercer le pouvoir directement → ce ne sont pas des partis.</div>
+    <div class="fb" id="fq10B">✅ Exact ! Les syndicats font partie de la <strong>société civile organisée</strong> : ils cherchent à influencer les politiques sans viser le pouvoir politique directement.</div>
+    <div class="fb" id="fq10C">❌ Les syndicats ne sont pas des institutions politiques de la Ve République (qui sont : Président, gouvernement, Parlement, Conseil constitutionnel…).</div>
+    <div class="fb" id="fq10D">❌ Les médias informent et débattent. Les syndicats défendent des intérêts économiques et sociaux.</div>
+  </div>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     CHAPITRE 5 : DIPLÔME, EMPLOI, SALAIRE
+══════════════════════════════════════════════ -->
+
+<div class="div"></div>
+<div id="ch5">
+<div class="sec-head">
+  <div class="sec-icon ico-c">🎓</div>
+  <div class="sec-meta">
+    <div class="label label-c">Chapitre 5 · Regards Croisés</div>
+    <h2>Quelles relations entre le diplôme, l'emploi et le salaire ?</h2>
+    <p>Capital humain, chômage, déterminants du salaire, inégalités salariales (genre, origine sociale)</p>
+  </div>
+</div>
+
+<div class="card cc">
+  <h3>📚 A. La poursuite d'études comme investissement en capital humain</h3>
+  <div class="def"><p>Le <strong>capital humain</strong> désigne l'ensemble des compétences, connaissances, expériences et qualifications qu'un individu acquiert par l'éducation, la formation et l'expérience professionnelle. Comme le capital physique, il peut être "investi" pour générer un rendement futur.</p></div>
+  <div class="schema">
+    <div class="schema-title">Raisonnement coût/bénéfice d'une poursuite d'études</div>
+    <div class="flow">
+      <div class="fbox fs">Coûts : frais de scolarité, manque à gagner (salaire non perçu), effort</div>
+      <div class="farrow">vs</div>
+      <div class="fbox fe">Bénéfices : salaire plus élevé, meilleur accès à l'emploi, épanouissement, réseaux</div>
+    </div>
+    <p style="margin-top:1rem;color:var(--muted);font-size:.84rem">Si Bénéfices actualisés > Coûts → l'investissement est rentable → il est rationnel de poursuivre les études</p>
+  </div>
+  <div class="ex"><p><strong>Données réelles (France, INSEE 2022) :</strong><br>
+  📉 Bac ou inférieur → chômage ≈ 10% / Salaire médian ≈ 1 500€ net/mois<br>
+  📈 Bac+5 et plus → chômage ≈ 3-4% / Salaire médian ≈ 2 500-3 000€ net/mois<br>
+  → Forte corrélation entre niveau de diplôme et indicateurs d'insertion professionnelle.</p></div>
+</div>
+
+<div class="card cc">
+  <h3>❌ B. Le manque de qualification comme cause du chômage</h3>
+  <div class="def"><p>Le <strong>chômage structurel</strong> est un chômage durable qui résulte d'inadéquations entre l'offre et la demande de travail, notamment due au manque de qualifications adaptées aux besoins du marché. Il se distingue du chômage conjoncturel (lié à un ralentissement économique).</p></div>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Cause du chômage</th><th>Explication</th><th>Solution associée</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Manque de qualifications</strong></td><td>Les chômeurs n'ont pas les compétences demandées par les employeurs (chômage structurel)</td><td>Formation professionnelle, apprentissage</td></tr>
+        <tr><td><strong>Ralentissement économique</strong></td><td>Les entreprises réduisent leurs effectifs par manque de débouchés (chômage conjoncturel)</td><td>Politique de relance budgétaire/monétaire</td></tr>
+        <tr><td><strong>Inadéquation géographique</strong></td><td>Les emplois ne sont pas là où sont les chômeurs</td><td>Aides à la mobilité, développement territorial</td></tr>
+        <tr><td><strong>Discrimination</strong></td><td>Certains candidats sont écartés pour des motifs illégaux (âge, genre, origine)</td><td>Législation anti-discrimination, CV anonyme</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="imp"><p>En France (2024), le taux de chômage est d'environ <strong>7-8%</strong> au sens du Bureau International du Travail (BIT). Pour être considéré chômeur au sens du BIT : être <em>sans emploi</em>, <em>disponible sous 2 semaines</em> et <em>en recherche active d'emploi</em>.</p></div>
+</div>
+
+<div class="card cc">
+  <h3>💸 C. Les déterminants du salaire</h3>
+  <div class="def"><p>Le <strong>salaire</strong> est la rémunération versée à un salarié en échange de son travail. Il est déterminé par plusieurs facteurs.</p></div>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Déterminant</th><th>Sens de l'effet</th><th>Explication</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Niveau de diplôme</strong></td><td>↑ diplôme → ↑ salaire</td><td>Le capital humain augmente la productivité attendue</td></tr>
+        <tr><td><strong>Expérience professionnelle / ancienneté</strong></td><td>↑ expérience → ↑ salaire</td><td>L'expérience améliore la productivité et justifie une rémunération plus haute</td></tr>
+        <tr><td><strong>Taille et secteur de l'entreprise</strong></td><td>Grande entreprise → salaire souvent + élevé</td><td>Grandes entreprises plus productives, conventions collectives plus favorables</td></tr>
+        <tr><td><strong>Type de contrat</strong></td><td>CDI > CDD > intérim (souvent)</td><td>Stabilité et protection associées à des rémunérations plus élevées</td></tr>
+        <tr><td><strong>Genre</strong></td><td>Femme → salaire souvent − élevé</td><td>Inégalité salariale femmes-hommes persistante (cf. ci-dessous)</td></tr>
+        <tr><td><strong>Origine sociale</strong></td><td>Milieu modeste → trajectoires salariales souvent moins favorables</td><td>Capital social, réseau, stéréotypes, auto-censure</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="calcbox"><p><strong>Le SMIC (Salaire Minimum Interprofessionnel de Croissance)</strong> est le salaire horaire brut minimum légal en France (≈11,88€/h brut en 2025, soit ≈ 1 803€ brut/mois pour 35h). Aucun salarié ne peut légalement être payé en-dessous.</p></div>
+</div>
+
+<div class="card cc">
+  <h3>⚖️ D. Les inégalités salariales selon le genre et l'origine sociale</h3>
+  <h4 style="color:var(--cross);margin:.8rem 0 .5rem">D.1 – Inégalités de salaire femmes-hommes</h4>
+  <div class="imp"><p>En France, les femmes gagnent en moyenne <strong>~17% de moins</strong> que les hommes en équivalent temps plein (INSEE 2022). Cet écart s'explique par plusieurs facteurs :</p>
+  <ul style="margin-top:.5rem;padding-left:1.3rem;color:#c5c8df">
+    <li><strong>Ségrégation professionnelle :</strong> les femmes sont sur-représentées dans des secteurs moins bien payés (éducation, soin, travail social)</li>
+    <li><strong>Temps partiel subi :</strong> davantage de femmes à temps partiel, souvent non choisi</li>
+    <li><strong>Maternité :</strong> les interruptions de carrière liées aux enfants pénalisent les femmes</li>
+    <li><strong>Discrimination pure :</strong> à poste et expérience identiques, un écart subsiste (~4-5%)</li>
+  </ul></div>
+
+  <h4 style="color:var(--cross);margin:1.2rem 0 .5rem">D.2 – Inégalités liées à l'origine sociale</h4>
+  <div class="ex"><p>Les inégalités de salaire reproduisent en partie les inégalités sociales d'origine :<br>
+  🎓 L'accès aux formations diplômantes (grandes écoles, filières sélectives) est socialement inégal → les enfants de cadres y accèdent bien plus souvent.<br>
+  🤝 Le réseau (capital social) hérité du milieu familial facilite l'accès à certains emplois bien rémunérés.<br>
+  📊 Les études montrent qu'à diplôme identique, des candidats avec des noms à consonance étrangère ont moins de chances d'être convoqués (discrimination à l'embauche).</p></div>
+
+  <details><summary>Le concept de "discrimination" en économie et sociologie</summary><div>
+    <p>La <strong>discrimination</strong> est un traitement différentiel injustifié fondé sur des caractéristiques non pertinentes pour le travail (genre, origine, âge, handicap, religion…). Elle est illégale en France et punie par la loi.</p>
+    <p style="margin-top:.5rem">On distingue :</p>
+    <ul><li><strong>Discrimination directe :</strong> une annonce qui précise "homme de moins de 35 ans recherché"</li>
+    <li><strong>Discrimination indirecte :</strong> une règle apparemment neutre qui défavorise en réalité un groupe protégé</li></ul>
+    <p style="margin-top:.5rem">Pour la mesurer, on utilise des <strong>tests de discrimination (testing)</strong> : envoyer des CV identiques avec des noms différents et comparer les taux de réponse.</p>
+  </div></details>
+</div>
+
+<!-- EXOS CH5 -->
+
+<div class="exo">
+  <h4>✏️ Exercices — Diplôme, Emploi & Salaire</h4>
+  <div class="q-block">
+    <p>1. Pourquoi la poursuite d'études peut-elle être analysée comme un "investissement" ?</p>
+    <div class="opts" id="q11">
+      <div class="opt" onclick="pick(this,'q11','A')"><div class="opt-l">A</div><span>Parce qu'on dépense de l'argent pour des livres et fournitures</span></div>
+      <div class="opt" onclick="pick(this,'q11','B')"><div class="opt-l">B</div><span>Parce qu'on supporte des coûts aujourd'hui pour obtenir des bénéfices futurs (meilleur emploi, salaire plus élevé) ✓</span></div>
+      <div class="opt" onclick="pick(this,'q11','C')"><div class="opt-l">C</div><span>Parce que l'État paye les études à notre place</span></div>
+      <div class="opt" onclick="pick(this,'q11','D')"><div class="opt-l">D</div><span>Parce qu'étudier est toujours gratuit en France</span></div>
+    </div>
+    <div class="fb" id="fq11A">❌ Les livres et fournitures sont des coûts, mais ce ne sont pas la raison principale du raisonnement en termes d'investissement.</div>
+    <div class="fb" id="fq11B">✅ Exact ! La théorie du <strong>capital humain</strong> (Becker, Schultz) : les études sont un investissement car on supporte des coûts maintenant (frais, temps, manque à gagner) pour obtenir des bénéfices futurs (salaire plus élevé, emploi plus stable).</div>
+    <div class="fb" id="fq11C">❌ L'État subventionne les études publiques mais ne les paye pas entièrement. Et même si c'était le cas, le raisonnement d'investissement reste valide (coût d'opportunité du temps).</div>
+    <div class="fb" id="fq11D">❌ Les études ne sont pas toujours gratuites (grandes écoles, formations privées), et même dans le public, il y a un "coût d'opportunité" (le salaire qu'on aurait pu gagner en travaillant).</div>
+  </div>
+  <div class="q-block">
+    <p>2. Selon les données statistiques, à diplôme égal, les femmes gagnent en général :</p>
+    <div class="opts" id="q12">
+      <div class="opt" onclick="pick(this,'q12','A')"><div class="opt-l">A</div><span>Plus que les hommes</span></div>
+      <div class="opt" onclick="pick(this,'q12','B')"><div class="opt-l">B</div><span>Exactement la même chose</span></div>
+      <div class="opt" onclick="pick(this,'q12','C')"><div class="opt-l">C</div><span>Moins que les hommes, même à poste et diplôme identiques ✓</span></div>
+      <div class="opt" onclick="pick(this,'q12','D')"><div class="opt-l">D</div><span>Moins que les hommes uniquement à cause du temps partiel</span></div>
+    </div>
+    <div class="fb" id="fq12A">❌ Non, c'est l'inverse. Les données INSEE montrent que les femmes gagnent moins en moyenne.</div>
+    <div class="fb" id="fq12B">❌ Même à diplôme et poste identiques, un écart de ~4-5% subsiste, inexpliqué par des facteurs objectifs = discrimination.</div>
+    <div class="fb" id="fq12C">✅ Exact ! Même à diplôme et expérience identiques, un écart subsiste. Il peut s'expliquer par la discrimination pure et d'autres facteurs comme les négociations salariales moins agressives en moyenne.</div>
+    <div class="fb" id="fq12D">❌ Le temps partiel explique une partie de l'écart global, mais pas la totalité. L'écart "inexpliqué" persiste même en isolant ce facteur.</div>
+  </div>
+  <div class="q-block">
+    <p>3. Julien n'a pas de diplôme. Il postule pour 30 emplois sans succès. Selon le programme, quelle est la cause principale de ses difficultés ?</p>
+    <div class="opts" id="q13">
+      <div class="opt" onclick="pick(this,'q13','A')"><div class="opt-l">A</div><span>Il n'y a aucun emploi disponible en France</span></div>
+      <div class="opt" onclick="pick(this,'q13','B')"><div class="opt-l">B</div><span>Le manque de qualification est une cause majeure du chômage ✓</span></div>
+      <div class="opt" onclick="pick(this,'q13','C')"><div class="opt-l">C</div><span>Les employeurs préfèrent les candidats étrangers</span></div>
+      <div class="opt" onclick="pick(this,'q13','D')"><div class="opt-l">D</div><span>Julien ne cherche pas assez activement</span></div>
+    </div>
+    <div class="fb" id="fq13A">❌ Des emplois existent, mais souvent ils nécessitent des qualifications que Julien n'a pas.</div>
+    <div class="fb" id="fq13B">✅ Exact ! Le <strong>manque de qualification</strong> est identifié par le programme officiel comme une cause structurelle du chômage. Les employeurs recherchent des compétences spécifiques.</div>
+    <div class="fb" id="fq13C">❌ Ce n'est pas une cause structurelle du chômage en France. La discrimination est illégale, et les données ne valident pas cette affirmation générale.</div>
+    <div class="fb" id="fq13D">❌ L'énoncé précise qu'il postule pour 30 emplois = recherche active. Le problème est structurel (qualifications), pas comportemental.</div>
+  </div>
+  <p style="font-weight:600;margin-bottom:.8rem;color:var(--white)">Vrai ou Faux ?</p>
+  <div class="vf-item"><div class="vf-text">L'expérience professionnelle est un déterminant du salaire au même titre que le diplôme.</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,true)">Vrai</button><button class="vf-btn" onclick="vf(this,false)">Faux</button></div><div class="vf-res"></div></div>
+  <div class="vf-item"><div class="vf-text">Le SMIC est un salaire minimum garanti par la loi en France.</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,true)">Vrai</button><button class="vf-btn" onclick="vf(this,false)">Faux</button></div><div class="vf-res"></div></div>
+  <div class="vf-item"><div class="vf-text">Les grandes écoles françaises sont accessibles de manière identique à tous les milieux sociaux.</div><div class="vf-btns"><button class="vf-btn" onclick="vf(this,false)">Vrai</button><button class="vf-btn" onclick="vf(this,true)">Faux</button></div><div class="vf-res"></div></div>
+</div>
+</div>
+
+</div><!-- /page -->
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+
+<footer>
+  <div class="big">📚 Bon courage pour tes SES !</div>
+  <p style="margin:.5rem 0 1.5rem">Programme complet conforme au Bulletin Officiel · 5 chapitres + Intro · Exercices interactifs</p>
+  <div class="chips" style="justify-content:center">
+    <span class="chip chip-g">⚗️ Intro aux SES</span>
+    <span class="chip chip-e">📈 Richesses & PIB</span>
+    <span class="chip chip-e">🛒 Marchés & Prix</span>
+    <span class="chip chip-s">🌱 Socialisation</span>
+    <span class="chip chip-p">🏛️ Vie politique</span>
+    <span class="chip chip-c">🎓 Diplôme & Emploi</span>
+  </div>
+</footer>
+<a href="#top" class="back" title="Haut de page">↑</a>
+
+<script>
+// ══ QCM ══
+const ANS={'qi1':'C','qi2':'B','q1':'B','q2':'A','q3':'C','q4':'B','q5':'B','q6':'B','q7':'B','q8':'B','q9':'C','q10':'B','q11':'B','q12':'C','q13':'B'};
+
+function pick(el,qid,choice){
+  document.querySelectorAll('#'+qid+' .opt').forEach(o=>o.classList.remove('ok','ko'));
+  ['A','B','C','D'].forEach(l=>{
+    const f=document.getElementById('f'+qid+l);
+    if(f){f.classList.remove('show','ok','ko');}
+  });
+  const correct=ANS[qid];
+  const isOk=choice===correct;
+  el.classList.add(isOk?'ok':'ko');
+  const fb=document.getElementById('f'+qid+choice);
+  if(fb){fb.classList.add('show',isOk?'ok':'ko');}
+}
+
+// ══ VF ══
+function vf(btn,isCorrect){
+  const parent=btn.closest('.vf-item');
+  parent.querySelectorAll('.vf-btn').forEach(b=>{b.classList.remove('vf-ok','vf-ko');});
+  btn.classList.add(isCorrect?'vf-ok':'vf-ko');
+  const res=parent.querySelector('.vf-res');
+  if(res) res.textContent=isCorrect?'✅':'❌';
+}
+
+// ══ CALCULATEURS ══
+function calcVA(){
+  const ca=parseFloat(document.getElementById('ca').value);
+  const ci=parseFloat(document.getElementById('ci').value);
+  const r=document.getElementById('res-va');
+  if(isNaN(ca)||isNaN(ci)){r.textContent='⚠️ Entrez des valeurs numériques';r.classList.add('show');return;}
+  const va=ca-ci;
+  r.innerHTML='<strong>Valeur Ajoutée = '+ca.toLocaleString('fr')+'€ − '+ci.toLocaleString('fr')+'€ = '+va.toLocaleString('fr')+'€</strong>'+(va<0?' ⚠️ VA négative : l\'entreprise perd de la valeur !':(va===0?' → Seuil de rentabilité':' → Richesse créée par l\'entreprise'));
+  r.classList.add('show');
+}
+function calcCroissance(){
+  const p1=parseFloat(document.getElementById('pib1').value);
+  const p2=parseFloat(document.getElementById('pib2').value);
+  const r=document.getElementById('res-croiss');
+  if(isNaN(p1)||isNaN(p2)||p1===0){r.textContent='⚠️ Entrez des valeurs numériques (PIB N-1 ≠ 0)';r.classList.add('show');return;}
+  const tx=((p2-p1)/p1*100).toFixed(2);
+  r.innerHTML='<strong>Taux de croissance = [('+p2+'−'+p1+')/'+p1+'] × 100 = '+tx+'%</strong>'+(tx>0?' → Croissance positive 📈':(tx<0?' → Récession 📉':' → Stagnation'));
+  r.classList.add('show');
+}
+
+// ══ SMOOTH SCROLL ══
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+</script>
+
+</body>
+</html>
